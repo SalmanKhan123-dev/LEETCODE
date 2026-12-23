@@ -189,6 +189,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/SalmanKhan123-dev/LEETCODE/tree/main/0002-add-two-numbers/) | Medium |
 | [0009-palindrome-number](https://github.com/SalmanKhan123-dev/LEETCODE/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/SalmanKhan123-dev/LEETCODE/tree/main/0013-roman-to-integer/) | Easy |
 | [0050-powx-n](https://github.com/SalmanKhan123-dev/LEETCODE/tree/main/0050-powx-n/) | Medium |
@@ -385,6 +386,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/SalmanKhan123-dev/LEETCODE/tree/main/0002-add-two-numbers/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/SalmanKhan123-dev/LEETCODE/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/SalmanKhan123-dev/LEETCODE/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/SalmanKhan123-dev/LEETCODE/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
@@ -406,6 +408,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/SalmanKhan123-dev/LEETCODE/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/SalmanKhan123-dev/LEETCODE/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0050-powx-n](https://github.com/SalmanKhan123-dev/LEETCODE/tree/main/0050-powx-n/) | Medium |
 | [0203-remove-linked-list-elements](https://github.com/SalmanKhan123-dev/LEETCODE/tree/main/0203-remove-linked-list-elements/) | Easy |
